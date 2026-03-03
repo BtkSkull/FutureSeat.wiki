@@ -1,5 +1,5 @@
 02-03-26
-Model 1 and trained model 1 – Percentile Prediction Model
+trained model 1 – Percentile Prediction Model
 
 Model 1 is a regression-based machine learning model designed to predict JEE percentile from user-provided marks. It uses a Random Forest Regressor to capture the non-linear relationship between marks and percentile distribution.
 
